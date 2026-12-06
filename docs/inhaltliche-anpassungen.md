@@ -45,6 +45,22 @@ Wenn der Code selbst angezeigt werden soll:
 
 Am besten werden für eine bessere Übersichtlichkeit sowohl im Bilder- als auch ganz besonders im Code-Order thematisch geordnete Unterordner verwendet. Standardmäßig ist das beispielsweise der *Beispiel*-Ordner *Material/Code/Beispielcode*.
 
+## Folien
+
+Die Folien werden aus den Inhaltskapiteln gerendert. Standardmäßig ist dabei jede Überschrift, welche mit zwei Rauten beginnt, ein Folienumbruch. Wie viele Rauten einer Überschrift zu einem Folienumbruch führen, kann man in *_quarto-folien.yml* ändern:
+
+![folien_slide_level](../images/folien_slide_level.png)
+
+Folienumbrüche können auch manuell mit folgender Syntax induziert werden:
+
+```markdown
+::: {.content-visible when-profile="folien"}
+***
+:::
+```
+
+Denken Sie daran bei Anpassungen der Inhaltskapitel auch immer die Auswirkung auf die Folien mitzuprüfen.
+
 ## Navigation
 
 [Vorseite](./quarto-dateien.md) / [Nachseite]()
